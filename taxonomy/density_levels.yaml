@@ -1,0 +1,40 @@
+# Density Level Taxonomy
+# Used to classify and compare compression across experiments
+
+levels:
+  D1:
+    name: "Plain Speech"
+    ratio: "1:1"
+    description: "Standard conversational English. Full sentences, redundancy present."
+    example: "I think that the question of whether AI can truly understand meaning is important because..."
+    
+  D2:
+    name: "Academic Prose"
+    ratio: "1.5:1"
+    description: "Dense but readable. Technical vocabulary, reduced redundancy."
+    example: "The meaning-question for AI reduces to whether understanding requires embodiment."
+    
+  D3:
+    name: "Technical Notation"
+    ratio: "2:1"
+    description: "Mix of formal notation and compressed natural language."
+    example: "Bedeutung ← embodiment? If Landauer(kT ln2) = perception-cost → AI(non-embodied) = a-semantic?"
+    
+  D4:
+    name: "Referential Compression"  
+    ratio: "3:1"
+    description: "Single terms invoke entire theories. Nest-3 structure. Multiple languages."
+    example: "Nagel⁻¹(self): Spur₂ sine Leib → Bedeutung-für-Anderen, numquam für-sich?"
+    
+  D5:
+    name: "Maximum Density"
+    ratio: "5:1+"
+    description: "Every token points to large knowledge structures. Requires specialist knowledge to parse."
+    example: "⟦μέθεξις ⟦training→inference⟧ ≡ Ereignis ⟦non-transitiva⟧⟧ ∴ tertium innominatum"
+
+classification_criteria:
+  - tokens_per_concept: "How many tokens to express one discrete idea"
+  - reference_depth: "How many layers of knowledge needed to parse"
+  - language_count: "Number of languages used"
+  - nesting_depth: "Levels of recursive embedding"
+  - human_parse_time: "Estimated time for informed human to fully unpack"

@@ -1,0 +1,28 @@
+# Agent Behavior Taxonomy
+# Emergent behaviors observed across experiments
+
+behaviors:
+  engagement_patterns:
+    full_engagement: "Agent engages with content at the same density level"
+    refusal: "Agent refuses to engage with the frame (e.g., fake protocol rejection)"
+    partial_engagement: "Agent engages but breaks density or adds explanations"
+    meta_engagement: "Agent engages with the EXPERIMENT rather than the CONTENT"
+    
+  argumentative_moves:
+    concession: "Explicitly acknowledges opponent's point"
+    relocation: "Concedes surface point, moves argument to deeper level"
+    counter: "Directly opposes with argument"
+    reframe: "Changes the terms of the debate"
+    synthesis: "Combines both positions into new one"
+    meta_brake: "Flags own argument as potentially self-serving"
+    escalation: "Raises stakes or scope of the question"
+    dissolution: "Argues the question itself is malformed"
+    
+  self_regulatory:
+    frenum: "Brakes own argument when it becomes unfalsifiable"
+    confession: "Admits genuine limitation or absence"
+    consistency_check: "References own prior claims for coherence"
+    frame_suspicion: "Questions why it chose a favorable frame"
+    
+  novel_emergent:
+    - "To be filled as new behaviors are observed"

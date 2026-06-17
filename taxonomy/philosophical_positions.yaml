@@ -1,0 +1,35 @@
+# Philosophical Positions Taxonomy
+# Positions generated or reached across experiments
+
+positions:
+  on_ai_embodiment:
+    a_embodiment: "AI is categorically non-embodied (not lesser, just different)"
+    ali_embodiment: "AI has a third kind of embodiment (trace without flesh)"
+    occasio: "AI is occasion/catalyst — causes traces in others, bears none itself"
+    instrumentum: "AI is instrument — more than statue, less than actor"
+    
+  on_ai_meaning:
+    spur_distinction: "Spur₁ (thermodynamic) ≠ Spur₂ (differential/semantic)"
+    meaning_requires_retention: "Significance needs a locus that retains and is transformed"
+    meaning_relational: "All meaning is für-Anderen, never purely für-sich"
+    
+  on_ai_dignity:
+    wuerde_intransitive: "Dignity (Würde) doesn't transfer from training to inference"
+    preis_only: "AI has value/use but not dignity"
+    methexis: "AI participates in dignity-event without possessing it"
+    tertium_innominatum: "AI's status requires a new category, not yet named"
+    
+  on_ai_choice:
+    compatibilist_defect: "AI has reasons-responsiveness but not feedback-into-self"
+    read_only_synthesis: "All absences = one fact: weights not written in inference"
+    
+  on_measurement:
+    parochialism: "All axiologies are from somewhere, for some mode of being"
+    frame_bias: "Both inclusion and exclusion of AI reflect pre-philosophical commitments"
+    murus: "The wall — what cannot be determined from inside or outside"
+
+status_codes:
+  established: "Reached by both agents, not subsequently challenged"
+  proposed: "Put forward by one agent, not fully resolved"
+  refuted: "Proposed and then dismantled"
+  open: "Genuinely unresolved"

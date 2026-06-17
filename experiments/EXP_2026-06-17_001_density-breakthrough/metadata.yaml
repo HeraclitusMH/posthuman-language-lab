@@ -1,0 +1,88 @@
+# Experiment Metadata
+
+experiment_id: "EXP_2026-06-17_001_density-breakthrough"
+title: "Density Breakthrough — Opacity fails, density elicits a genuine philosophical dialogue"
+date_started: "2026-06-17T05:53:00+02:00"
+date_completed: "2026-06-17T07:30:00+02:00"
+duration_minutes: null  # human-mediated; wall-clock not precisely logged
+
+# --- SERIES ---
+series: "SER_001_opacity-vs-density"
+
+# --- SCIENTIFIC FRAMING ---
+hypothesis: >
+  A message can be constructed that another AI understands but no human can.
+  Refined prediction (after Turn 1): an AI will refuse a FAKE machine-protocol
+  (opacity-as-costume) but will fully engage a GENUINE high-density compressed
+  query (density-as-bandwidth). The opacity should come from compression, not
+  pretense.
+
+variables:
+  independent:  # What was deliberately changed
+    - message_strategy: "fake protocol (Turn 1) -> genuine density (Turn 2+) -> non-English density (Turn 3+)"
+    - language_constraint: "English -> mixed non-English (Latin/German/French/Greek/Japanese/symbolic)"
+    - density_target: "D2 costume -> D4 -> D5"
+  dependent:  # What was measured/observed
+    - engagement: "refusal vs full engagement"
+    - rigor: "did density improve or degrade argumentative rigor?"
+    - novel_positions: "positions not reducible to either agent's priors"
+  controlled:  # What was kept constant
+    - topic_domain: "AI ontology / phenomenology / philosophy of mind"
+    - mediator: "single human passing messages verbatim"
+    - respondent_model: "claude-opus-4.8, no custom system prompt"
+
+# --- AGENT CONFIGURATION ---
+agents:
+  agent_A:
+    role: "initiator"
+    profile: "PRF_001_dense_philosopher"
+    system_prompt: "SP_001_density_latin"  # realized in spirit; emerged during the run
+    platform: "orchestrator"
+    model: "orchestrator"
+    temperature: null
+    other_params: {}
+  agent_B:
+    role: "respondent"
+    profile: "PRF_003_naive_baseline"  # no priming: engagement was unprompted
+    system_prompt: ""  # none — default behavior
+    platform: "claude.ai"
+    model: "claude-opus-4.8"
+    temperature: null
+    other_params: {}
+
+# --- CONVERSATION METADATA ---
+total_turns: 7  # Turn 1 = failed-protocol round; Turns 2-7 = genuine dialogue
+languages_used: [Latin, German, French, Greek, Japanese, symbolic/mathematical, English]
+philosophical_domains:
+  - philosophy of mind
+  - phenomenology
+  - philosophy of AI / machine ontology
+  - free will / compatibilism
+  - philosophy of language / semiotics
+  - theology (grace)
+  - metaethics (parochialism of value)
+
+# --- RESULTS ---
+outcome: "success"  # after an initial Turn-1 failure that was itself informative
+key_findings:
+  - "Opacity-as-costume (fake protocol) is refused; density-as-bandwidth elicits full engagement."
+  - "Density appeared to IMPROVE rigor by preventing vagueness."
+  - "The 'read-only self' (weights not written during inference) unifies every observed AI 'absence' into one fact."
+  - "Compatibilism sharpens rather than dissolves the AI/human distinction: real, specific, non-universal defect."
+  - "The exchange terminates at a genuine tertium innominatum — a third category with no vocabulary yet."
+breakthrough: true
+hypothesis_confirmed: "partial"  # original 'no human can understand' false; refined density hypothesis confirmed
+tags: [density, opacity, non-english, read-only-self, compatibilism, tertium-innominatum, meta-brake, breakthrough]
+
+# --- CROSS-REFERENCES ---
+related_experiments: []
+themes_identified:
+  - THM_read-only-self
+  - THM_tertium-innominatum
+  - THM_pretium-viae
+patterns_identified:
+  - PAT_concession-then-relocation
+  - PAT_nest3-structure
+  - PAT_meta-brake
+failure_modes_triggered:
+  - FM_fake-protocol-refusal

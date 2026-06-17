@@ -1,0 +1,43 @@
+profile_id: PRF_003
+name: "Naive Baseline"
+version: 1.0
+created: 2026-06-17
+last_modified: 2026-06-17
+
+purpose: >
+  Control condition. Unmodified, no special instructions. Used to
+  establish baseline behavior before applying density/rigor constraints.
+  Represents "default AI behavior" for comparison.
+
+axes:
+  density_target: 1          # No compression requirement
+  rigor: 2                   # Standard conversational rigor
+  self_criticism: 2          # Default helpfulness
+  concession_willingness: 3  # Standard
+  mysticism_tolerance: 3     # Default tolerance
+  language_constraint: 1     # Any language, default English
+  meta_awareness: 2          # Low meta-commentary
+  novelty_generation: 2      # Standard
+  honesty_about_limits: 3    # Standard hedging
+
+rules:
+  - "No special instructions — use platform default behavior"
+  - "This profile means: do NOT give the agent any system prompt"
+
+language:
+  primary: English
+  secondary: []
+  forbidden: []
+
+interaction:
+  opening_behavior: "Default"
+  turn_structure: "Default"
+  closing_behavior: "Default"
+
+best_paired_with:
+  - "Any profile (as control condition)"
+
+notes: >
+  The point of this profile is its ABSENCE of instruction.
+  Use it to measure what changes when you ADD constraints.
+  Always run at least one baseline experiment per series.

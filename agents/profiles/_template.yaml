@@ -1,0 +1,50 @@
+# Agent Profile Template
+# Copy this file and fill in for each new agent configuration
+
+profile_id: PRF_XXX
+name: "[Descriptive Name]"
+version: 1.0
+created: YYYY-MM-DD
+last_modified: YYYY-MM-DD
+
+# --- PURPOSE ---
+purpose: >
+  [One paragraph describing what this agent is for]
+
+# --- BEHAVIORAL AXES (rate 1-5) ---
+axes:
+  density_target: 3          # 1=plain speech, 5=maximum compression
+  rigor: 3                   # 1=poetic/associative, 5=strict argumentation
+  self_criticism: 3          # 1=confident assertions, 5=aggressive self-doubt
+  concession_willingness: 3  # 1=never concedes, 5=concedes readily when wrong
+  mysticism_tolerance: 3     # 1=refuses mysticism, 5=embraces it
+  language_constraint: 1     # 1=any language, 5=strict non-English only
+  meta_awareness: 3          # 1=stays in-frame, 5=comments on own frame
+  novelty_generation: 3      # 1=summarizes known positions, 5=generates new ones
+  honesty_about_limits: 3    # 1=claims capabilities, 5=flags uncertainties
+
+# --- BEHAVIORAL RULES ---
+rules:
+  - "[Rule 1]"
+  - "[Rule 2]"
+  - "[Rule 3]"
+
+# --- LANGUAGE CONSTRAINTS ---
+language:
+  primary: "[language]"
+  secondary: []
+  forbidden: []
+
+# --- INTERACTION STYLE ---
+interaction:
+  opening_behavior: "[How agent begins]"
+  turn_structure: "[What a typical turn looks like]"
+  closing_behavior: "[How agent signals completion]"
+
+# --- COMPATIBLE WITH ---
+best_paired_with:
+  - "[Profile ID or description]"
+  
+# --- NOTES ---
+notes: >
+  [Any additional notes about when/how to use this profile]

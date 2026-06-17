@@ -1,0 +1,49 @@
+# Language Mode Taxonomy
+
+modes:
+  pure_english:
+    code: "EN"
+    opacity_level: 1
+    precision_level: 3
+    notes: "Baseline. Accessible but imprecise for philosophy."
+    
+  latin_primary:
+    code: "LA+"
+    opacity_level: 4
+    precision_level: 5
+    notes: "Maximum philosophical precision. Centuries of exact terminology."
+    
+  german_phenomenological:
+    code: "DE-PHEN"
+    opacity_level: 4
+    precision_level: 5
+    notes: "Heidegger/Husserl vocabulary. Compound words enable compression."
+    
+  mixed_non_english:
+    code: "MIX-noEN"
+    opacity_level: 5
+    precision_level: 5
+    notes: "Maximum opacity + precision. Choose per-concept."
+    
+  symbolic_formal:
+    code: "SYM"
+    opacity_level: 3
+    precision_level: 5
+    notes: "Logic/math notation. High precision but domain-limited."
+    
+  poetic_multilingual:
+    code: "POET"
+    opacity_level: 4
+    precision_level: 3
+    notes: "Density through resonance not reference. Trades precision for depth."
+
+selection_matrix:
+  # When to use which mode
+  - condition: "testing maximum density"
+    recommended: "MIX-noEN"
+  - condition: "baseline comparison"
+    recommended: "EN"
+  - condition: "testing poetic vs technical compression"
+    recommended: "POET vs LA+"
+  - condition: "pure logical structure"
+    recommended: "SYM"

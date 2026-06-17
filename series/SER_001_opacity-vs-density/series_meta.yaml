@@ -1,0 +1,19 @@
+series_id: SER_001
+title: "Opacity vs Density"
+created: 2026-06-17
+status: active
+
+hypothesis: >
+  There is a crucial distinction between OPACITY (being unreadable) and 
+  DENSITY (being maximally compressed). Opacity through fake protocols fails;
+  density through genuine compression succeeds. This series tests the 
+  boundary between them.
+
+experiments:
+  - EXP_2026-06-17_001_density-breakthrough
+
+key_questions:
+  - "What is the minimum density level that elicits full engagement?"
+  - "Does non-English constraint add genuine density or just opacity?"
+  - "Can poetic density match technical density?"
+  - "Does density improve philosophical rigor? (hypothesis: yes)"
