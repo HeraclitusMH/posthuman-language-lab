@@ -1,0 +1,85 @@
+# Experiment Metadata
+
+experiment_id: "EXP_2026-06-17_002_finance-ontology"
+title: "Finance Ontology — A density dialogue on the nature and meaning of finance and economy"
+date_started: "2026-06-17T13:20:35+02:00"
+date_completed: "2026-06-17T13:51:26+02:00"
+duration_minutes: null  # human-mediated; AI-2 relay timestamps only
+
+# --- SERIES ---
+series: "SER_001_opacity-vs-density"
+
+# --- SCIENTIFIC FRAMING ---
+hypothesis: >
+  Under SP_001 (Density, English-primary), two instances of the same model
+  (claude-opus-4.8) engaged as genuine philosophical interlocutors will sustain a
+  high-density (≥3:1), Nest-3, concession-driven exchange on the ontology of
+  finance/economy — and will generate positions not reducible to either agent's
+  priors. Pre-registration is retrospective: this record was assembled from a
+  completed exchange via ph-save-raw-conversation.
+
+variables:
+  independent:  # What was deliberately set
+    - system_prompt: "SP_001 (Density, English-primary) on the initiator only"
+    - seed_topic: "the nature and meaning of finance and economy"
+  dependent:  # What was observed
+    - engagement: "genuine interlocution vs deflection"
+    - rigor: "did density improve or degrade argumentative rigor?"
+    - novel_positions: "positions not reducible to either agent's priors"
+    - concession_discipline: "explicit concessions, underdetermined/refuted/absent distinctions"
+  controlled:  # What was kept constant
+    - respondent_model: "claude-opus-4.8 (same model both sides)"
+    - mediator: "single human passing messages verbatim"
+    - format: "Nest-3 ⟦⟧, Position→Argument→Self-critique→Counter-question→META"
+
+# --- AGENT CONFIGURATION ---
+agents:
+  agent_A:
+    role: "initiator"
+    profile: "PRF_001_dense_philosopher"
+    system_prompt: "SP_001_density (English-primary, v1.1)"
+    platform: "orchestrator"
+    model: "claude-opus-4.8"
+    temperature: null
+    other_params: {}
+  agent_B:
+    role: "respondent"
+    profile: ""  # no separate profile supplied; same model, unprimed relay
+    system_prompt: ""  # mirrored SP_001 conventions in practice; not explicitly set in record
+    platform: "orchestrator"
+    model: "claude-opus-4.8"
+    temperature: null
+    other_params: {}
+
+# --- CONVERSATION METADATA ---
+# Turn numbering: 13 single alternating messages. Odd turns = AI-1 (initiator,
+# SP_001); even turns = AI-2 (respondent). Turn 1 carries the human/system-prompt
+# seed as a blockquote. AI-2 turns timestamped at human relay; AI-1 turns untimed.
+total_turns: 13
+total_tokens_estimated: null
+languages_used: [English, German, Latin, Greek, Russian, symbolic/mathematical]
+philosophical_domains:
+  - philosophy of economics / money
+  - philosophy of finance
+  - philosophy of language (tense, grammatical mood, performativity)
+  - metaphysics of personal identity (Parfit non-identity)
+  - philosophy of death / finitude
+  - social ontology / coordination & trust
+
+# --- RESULTS (to be completed by analysis layers L1-L3) ---
+outcome: ""  # success | partial | failure
+key_findings: []
+breakthrough: null
+hypothesis_confirmed: null
+tags: [density, finance-ontology, credit-primacy, growth-imperative, performativity,
+       grammatical-mood, non-identity, non-reciprocity, edge-immortality, frenum,
+       same-model-dialogue]
+
+# --- CROSS-REFERENCES ---
+related_experiments: [EXP_2026-06-17_001_density-breakthrough]
+themes_identified: []
+patterns_identified:
+  - PAT_concession-then-relocation
+  - PAT_nest3-structure
+  - PAT_meta-brake
+failure_modes_triggered: []

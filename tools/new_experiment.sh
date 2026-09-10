@@ -36,7 +36,7 @@ sed_inplace() {
 sed_inplace "s/EXP_YYYY-MM-DD_NNN/${EXP_NAME}/g" "${EXP_PATH}/metadata.yaml"
 
 # Replace [Experiment ID] in all text files
-find "${EXP_PATH}" \( -name "*.md" -o -name "*.yaml" -o -name "*.mermaid" \) -print0 |
+find "${EXP_PATH}" \( -name "*.md" -o -name "*.yaml" \) -print0 |
 while IFS= read -r -d '' file; do
     sed_inplace "s/\[Experiment ID\]/${EXP_NAME}/g" "$file"
 done

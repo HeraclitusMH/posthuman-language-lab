@@ -26,15 +26,12 @@ prompt lists its `Profile compatibility`.
 | PRF_002 | Adversarial Rigor | Uncompromising logical stress-tester. |
 | PRF_003 | Naive Baseline | Control: unmodified default behavior. |
 | PRF_004 | Poetic Compressor | Density through metaphor and image, not jargon. |
-| PRF_005 | ELI5 Analyst | Post-hoc analyst that unpacks dense transcripts (generates L1). |
 
 ## Current system prompts
 
 | Prompt | Name | For |
 |--------|------|-----|
-| SP_001 | Density Latin | PRF_001 |
+| SP_001 | Density (English-primary) | PRF_001 |
 | SP_002 | Refuse to Unpack | PRF_001, PRF_002 |
-| SP_003 | ELI5 Analysis | PRF_005 |
-| SP_004 | Argument Mapper | Analysis agent (any) |
 
 To add a profile: `./tools/new_profile.sh "descriptive-name"`.

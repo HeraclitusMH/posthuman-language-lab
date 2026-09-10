@@ -23,8 +23,8 @@ Create a new experiment from the template:
 ```
 
 This scaffolds `experiments/EXP_<date>_<NNN>_density-without-latin/` with
-`metadata.yaml`, `hypothesis.md`, an empty `transcripts/raw.md`, all five
-analysis layers, and the three maps.
+`metadata.yaml`, `hypothesis.md`, an empty `transcripts/raw.md`, and the three
+analysis layers (L1 explainer, L2 summary, L3 glossary).
 
 Then, following the [protocol](PROTOCOL.md):
 
@@ -33,7 +33,7 @@ Then, following the [protocol](PROTOCOL.md):
 3. Pick agent profiles from [`agents/profiles/`](agents/profiles/) for each side.
 4. Run the conversation.
 5. Paste the verbatim exchange into `transcripts/raw.md` — **never edit it after**.
-6. Generate the analysis layers (L1 ELI5, L3 argument map, etc.).
+6. Generate the analysis layers (L1 explainer, L2 summary, L3 glossary).
 7. Write `results.md` comparing the outcome to your hypothesis.
 8. Tag themes, patterns, and failure modes; update the series synthesis.
 
@@ -66,7 +66,7 @@ Create a new agent profile:
 
 The lab runs **pre-registered, layered, reproducible** experiments. The raw
 transcript is sacred (never edited); all interpretation lives in parallel layers
-(L1–L5) and maps, every one cross-referenced by turn number. Failures have equal
+(L1–L3), every one cross-referenced by turn number. Failures have equal
 status to successes. The classification taxonomy grows organically as new
 behaviors are observed.
 

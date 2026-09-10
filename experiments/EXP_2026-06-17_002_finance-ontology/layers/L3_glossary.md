@@ -1,4 +1,4 @@
-# L4 — Philosophical Glossary — [Experiment ID]
+# L3 — Philosophical Glossary — [Experiment ID]
 
 > Terms defined AS USED IN THIS CONVERSATION (not general definitions)
 

@@ -1,4 +1,4 @@
-# L4 — Philosophical Glossary — EXP_2026-06-17_001_density-breakthrough
+# L3 — Philosophical Glossary — EXP_2026-06-17_001_density-breakthrough
 
 > Terms defined AS USED IN THIS CONVERSATION (not general definitions).
 > Alphabetical. Turn references match `transcripts/raw.md`.

@@ -13,15 +13,9 @@ EXP_YYYY-MM-DD_NNN_short-description/
 │   ├── raw.md             # verbatim exchange — NEVER edited after saving
 │   └── raw_assets/        # screenshots, API JSON, etc.
 ├── layers/                # parallel interpretations, cross-referenced by turn
-│   ├── L1_eli5.md         # plain-language unpacking
-│   ├── L2_annotated.md    # raw + inline annotations
-│   ├── L3_argument_map.md # claims, threads, status, dependency graph
-│   ├── L4_philosophical_glossary.md  # terms as used HERE
-│   └── L5_meta_observations.md       # patterns, surprises, next steps
-├── maps/
-│   ├── dialogue_flow.mermaid     # argument flow diagram
-│   ├── concession_tracker.yaml   # who conceded what, and consequences
-│   └── position_evolution.yaml   # how each position changed per turn
+│   ├── L1_eli5.md         # readable sentence-by-sentence explainer (usually longer than raw)
+│   ├── L2_summary.md      # structured summary: threads, outcomes, concessions
+│   └── L3_glossary.md     # terms as used HERE
 └── results.md             # outcome vs hypothesis, findings, classification
 ```
 
@@ -30,14 +24,14 @@ experiments inside it.
 
 ## Completion criteria (PROTOCOL.md §8)
 
-- **COMPLETE:** metadata + raw + L1 + L3 + results.md filled.
-- **FULLY ANALYZED:** all 5 layers + all 3 maps filled.
+- **COMPLETE:** metadata + raw + L1 + results.md filled.
+- **FULLY ANALYZED:** all 3 layers (L1, L2, L3) filled.
 
 ## Index
 
 | Experiment | Date | Series | Outcome | Status |
 |------------|------|--------|---------|--------|
-| [`EXP_2026-06-17_001_density-breakthrough`](EXP_2026-06-17_001_density-breakthrough/) | 2026-06-17 | SER_001 | success | L1, L3, L4, results filled; L2 + L5 = templates |
+| [`EXP_2026-06-17_001_density-breakthrough`](EXP_2026-06-17_001_density-breakthrough/) | 2026-06-17 | SER_001 | success | L1, L3, results filled; L2 = template |
 
 ## Create a new experiment
 

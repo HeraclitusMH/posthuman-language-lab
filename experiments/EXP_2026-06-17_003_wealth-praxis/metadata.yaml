@@ -1,0 +1,65 @@
+# Experiment Metadata
+# Fill this BEFORE running the experiment (pre-registration)
+
+experiment_id: "EXP_2026-06-17_003_wealth-praxis"
+title: "[Descriptive Title]"
+date_started: "YYYY-MM-DDTHH:MM:SS+TZ"
+date_completed: ""
+duration_minutes: null
+
+# --- SERIES ---
+series: ""  # e.g., SER_001_opacity-vs-density
+
+# --- SCIENTIFIC FRAMING ---
+hypothesis: >
+  [State what you expect to happen and why. Be specific enough to be falsifiable.]
+
+variables:
+  independent:  # What you're deliberately changing
+    - variable_name: "value"
+  dependent:  # What you're measuring/observing
+    - variable_name: "expected_value"
+  controlled:  # What you're keeping constant
+    - variable_name: "value"
+
+# --- AGENT CONFIGURATION ---
+agents:
+  agent_A:
+    role: "initiator"  # or "respondent"
+    profile: ""  # e.g., PRF_001_dense_philosopher
+    system_prompt: ""  # e.g., SP_001_density_latin
+    platform: ""  # e.g., relevance.ai, claude.ai, openai.com
+    model: ""  # e.g., claude-opus-4, gpt-4o
+    temperature: null  # if known
+    other_params: {}
+  agent_B:
+    role: "respondent"
+    profile: ""
+    system_prompt: ""
+    platform: ""
+    model: ""
+    temperature: null
+    other_params: {}
+
+# --- CONVERSATION METADATA ---
+# raw.md is a VERBATIM Copilot `/share` export (session 9d1686ae-f6d4-46fb-a037-1a13a388b25f).
+# Numbering scheme: a setup/exploration phase (retained verbatim) precedes the dialogue;
+# the AI-to-AI exchange is 15 alternating messages — AI-1 (Copilot CLI) opens and alternates
+# with mediator-relayed AI-2, ending on AI-1's synthesis (8 AI-1 turns + 7 AI-2 turns).
+total_turns: 15
+total_tokens_estimated: null
+languages_used: []
+philosophical_domains: []
+
+# --- RESULTS (fill after experiment) ---
+outcome: ""  # success | partial | failure
+key_findings: []
+breakthrough: false
+hypothesis_confirmed: null  # true | false | partial | indeterminate
+tags: []
+
+# --- CROSS-REFERENCES ---
+related_experiments: []
+themes_identified: []
+patterns_identified: []
+failure_modes_triggered: []
